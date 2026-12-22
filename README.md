@@ -2,7 +2,7 @@
 
 I’m a computer science student at Atria University in Bengaluru, graduating in 2028. I build web applications and machine learning tools, and I’m looking for **software engineering and AI/ML internships**.
 
-[Portfolio](https://shrutikushwaha2110-ux.github.io/Portfolio/) · [Résumé (PDF)](https://shrutikushwaha2110-ux.github.io/Portfolio/Shruti-Kushwaha-Resume.pdf) · [Email me](mailto:shrutikushwaha2110@gmail.com)
+[Portfolio](https://shrutikushwaha2110-ux.github.io/Portfolio/) · [Résumé (PDF)](https://shrutikushwaha2110-ux.github.io/Portfolio/Shruti-Kushwaha-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/shruti-kushwaha-234b84318/) · [Email me](mailto:shrutikushwaha2110@gmail.com)
 
 ## What I’m working on
 
